@@ -1,6 +1,0 @@
-['ID', 'KIDSDRIV', 'BIRTH', 'AGE', 'HOMEKIDS', 'YOJ', 'INCOME', 'PARENT1', 'HOME_VAL', 'MSTATUS', 'GENDER', 'EDUCATION', 'OCCUPATION', 'TRAVTIME', 'CAR_USE', 'BLUEBOOK', 'TIF', 'CAR_TYPE', 'RED_CAR', 'OLDCLAIM', 'CLM_FREQ', 'REVOKED', 'MVR_PTS', 'CLM_AMT', 'CAR_AGE', 'CLAIM_FLAG', 'URBANICITY']
-          ID  KIDSDRIV    BIRTH  ...  CAR_AGE  CLAIM_FLAG           URBANICITY
-0   63581743         0  16MAR39  ...     18.0           0  Highly Urban/ Urban
-1  132761049         0  21JAN56  ...      1.0           0  Highly Urban/ Urban
-
-[2 rows x 27 columns]
