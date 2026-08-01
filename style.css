@@ -1,0 +1,280 @@
+/* Modern Light Theme Styling for Car Insurance Storytelling App */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #0F172A;
+    background-color: #F8FAFC;
+}
+
+/* Main Container Padding */
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1200px;
+}
+
+/* Modern Card Layouts */
+.stCard {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+    border: 1px solid #E2E8F0;
+    margin-bottom: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stCard:hover {
+    box-shadow: 0 10px 25px -3px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+}
+
+/* Hero Header Banner */
+.hero-container {
+    background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 50%, #0D9488 100%);
+    border-radius: 20px;
+    padding: 2.2rem 2rem;
+    color: #FFFFFF;
+    margin-bottom: 1.8rem;
+    box-shadow: 0 12px 30px -5px rgba(37, 99, 235, 0.3);
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #E0F2FE;
+    font-weight: 400;
+    max-width: 850px;
+    line-height: 1.6;
+}
+
+.hero-badge {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #FFFFFF;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 0.8rem;
+}
+
+/* Executive Metric Cards */
+.metric-box {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #2563EB;
+    border-radius: 14px;
+    padding: 1.25rem 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.metric-label {
+    font-size: 0.82rem;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.metric-sub {
+    font-size: 0.85rem;
+    color: #059669;
+    font-weight: 600;
+    margin-top: 0.4rem;
+}
+
+.metric-sub-negative {
+    font-size: 0.85rem;
+    color: #DC2626;
+    font-weight: 600;
+    margin-top: 0.4rem;
+}
+
+/* Story Chapters & Callouts */
+.chapter-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #E2E8F0;
+    padding-bottom: 0.75rem;
+}
+
+.chapter-number {
+    background-color: #2563EB;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.chapter-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1E293B;
+    margin: 0;
+}
+
+.insight-callout {
+    background-color: #EFF6FF;
+    border-left: 4px solid #3B82F6;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    color: #1E40AF;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.insight-callout strong {
+    color: #1E3A8A;
+}
+
+.success-callout {
+    background-color: #ECFDF5;
+    border-left: 4px solid #10B981;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    color: #065F46;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.warning-callout {
+    background-color: #FFFBEB;
+    border-left: 4px solid #F59E0B;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    color: #92400E;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Tier Badges */
+.tier-badge-1 {
+    background-color: #D1FAE5;
+    color: #065F46;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 1px solid #A7F3D0;
+}
+
+.tier-badge-2 {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 1px solid #BFDBFE;
+}
+
+.tier-badge-3 {
+    background-color: #FEF3C7;
+    color: #92400E;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 1px solid #FDE68A;
+}
+
+.tier-badge-4 {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 1px solid #FCA5A5;
+}
+
+/* Diagram / Infographic Cards */
+.infographic-card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.infographic-header {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #0F172A;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.infographic-step {
+    background: #F1F5F9;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.step-icon {
+    font-size: 1.4rem;
+    background: white;
+    padding: 8px;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Custom Streamlit Tabs Styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: #F1F5F9;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 48px;
+    white-space: pre-wrap;
+    background-color: transparent;
+    border-radius: 8px;
+    color: #64748B;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #FFFFFF !important;
+    color: #2563EB !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
